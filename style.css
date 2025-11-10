@@ -1,0 +1,95 @@
+/* --- CUSTOM STYLES & DARK MODE SETUP --- */
+        
+:root {
+    --primary-color: #2563EB; /* Blue-600 (Light Mode Accent) */
+    --secondary-color: #FBBF24; /* Amber-400 (Light Mode Secondary Accent) */
+}
+
+/* Dark Mode Overrides (Applied when <html class="dark"> is set) */
+html.dark {
+    --primary-color: #FBBF24; /* Amber-400 (Dark Mode Accent) */
+    --secondary-color: #2563EB; /* Blue-600 (Dark Mode Secondary Accent) */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9fafb; /* Light Gray Background */
+    color: #1f2937; /* Gray-900 Text */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+html.dark body {
+    background-color: #111827; /* Dark Blue-Gray Background */
+    color: #f7f7f5; /* Light Gray Text */
+}
+
+/* Style for the fixed header */
+#header-nav {
+    backdrop-filter: blur(8px);
+    background-color: rgba(255, 255, 255, 0.9);
+    z-index: 50;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+html.dark #header-nav {
+    background-color: rgba(31, 41, 55, 0.95); /* Gray-800 Dark */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+}
+
+/* Dynamic Primary Accent Styles */
+.section-title {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 0.5rem;
+    margin-bottom: 2rem;
+    color: inherit; /* Inherit body color */
+}
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--primary-color);
+    border-radius: 9999px;
+    transition: background-color 0.3s;
+}
+
+/* Dynamic Accent Badges */
+.badge {
+    display: inline-flex;
+    padding: 0.5rem 1rem;
+    background-color: #EBF8FF; /* Light Blue */
+    color: var(--primary-color);
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    border: 1px solid #BEE3F8;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+html.dark .badge {
+    background-color: #374151; /* Dark Gray */
+    color: var(--primary-color); /* Uses Amber in dark mode */
+    border: 1px solid #4B5563;
+}
+
+/* --- Profile Image Container - Professional Rounded Square --- */
+.profile-img-container {
+    width: 18rem; /* w-72 */
+    height: 18rem; /* h-72 */
+    border-radius: 2.5rem; /* Rounded Square */
+    overflow: hidden;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    border: 6px solid var(--primary-color); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #DBEAFE; /* Light blue fallback */
+    transition: border-color 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+html.dark .profile-img-container {
+    background-color: #374151; /* Dark gray fallback */
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.2); 
+    /* CHANGED: Subtle white border for dark mode */
+    border: 6px solid rgba(255, 255, 255, 0.1);
+}

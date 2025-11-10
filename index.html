@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hetal Devikar | Computer Science Portfolio</title>
+    <!-- Load Tailwind CSS CDN for utility classes -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    
+    <!-- Link to Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="transition-colors duration-300">
+
+    <!-- Fixed Header/Navigation -->
+    <header id="header-nav" class="sticky top-0 transition-colors duration-300">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold text-gray-900 dark:text-gray-400 tracking-tight transition-colors duration-300">
+                <span class="text-blue-600 dark:text-amber-400 transition-colors duration-300">HETAL</span> DEVIKAR
+            </div>
+            
+            <div class="flex items-center space-x-8 font-medium">
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" class="p-2 rounded-full text-gray-700 hover:text-blue-600 dark:text-gray-300 dark:hover:text-amber-400 transition-colors duration-300" aria-label="Toggle theme mode">
+                    <!-- Icon updated by JS -->
+                </button>
+
+                <!-- Navigation Links -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="hover:text-blue-600 dark:hover:text-amber-400 transition-colors duration-300">About</a>
+                    <a href="#skills" class="hover:text-blue-600 dark:hover:text-amber-400 transition-colors duration-300">Skills</a>
+                    <a href="#experience" class="hover:text-blue-600 dark:hover:text-amber-400 transition-colors duration-300">Experience</a>
+                    <a href="#projects" class="hover:text-blue-600 dark:hover:text-amber-400 transition-colors duration-300">Projects</a>
+                    <a href="#achievements" class="hover:text-blue-600 dark:hover:text-amber-400 transition-colors duration-300">Achievements</a>
+                    <a href="#contact" class="hover:text-blue-600 dark:hover:text-amber-400 transition-colors duration-300">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- 1. Hero / About Me Section -->
+        <section id="about" class="py-16 md:py-24 flex flex-col md:flex-row items-center gap-10">
+            <div class="md:w-3/5">
+                <p class="text-xl text-gray-500 dark:text-gray-400 mb-2 transition-colors duration-300">Hello, I'm</p>
+                <h1 class="text-5xl md:text-7xl font-extrabold mb-4 leading-tight">
+                    Hetal <span class="text-blue-600 dark:text-amber-400 transition-colors duration-300">Devikar</span>
+                </h1>
+                <h2 class="text-2xl md:text-3xl font-semibold text-gray-800 dark:text-gray-400 mb-6 transition-colors duration-300">
+                    Fresher Graduate | Computer Science & Engineering Student
+                </h2>
+                <p class="text-lg text-gray-800 dark:text-gray-400 max-w-2xl mb-8 transition-colors duration-300">
+                    Results-oriented student with a strong foundation in core Computer Science subjects and technical skills like Core Java, MySQL, Oracle Integration cloud, SOA, OSB. Passionate about leveraging technology to create innovative solutions. Proven ability to lead and collaborate effectively in team environments.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#projects" class="px-6 py-3 bg-blue-600 dark:bg-amber-400 text-white dark:text-gray-900 font-semibold rounded-lg shadow-md hover:bg-blue-700 dark:hover:bg-amber-500 transition duration-300 transform hover:scale-105">
+                        View Projects
+                    </a>
+                    <a href="mailto:hetaldevikar2@gmail.com" class="px-6 py-3 border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-600 font-semibold rounded-lg shadow-md hover:bg-gray-100 dark:hover:bg-gray-700 transition duration-300 transform hover:scale-105">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-2/5 flex justify-center">
+                <!-- Profile Image Container: ID is used by JS to inject the image or placeholder -->
+                <div id="profile-image-container" class="profile-img-container">
+                    <!-- Content injected by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <div class="border-b border-gray-200 dark:border-gray-700 my-8 transition-colors duration-300"></div>
+
+        <!-- 2. Skills Section -->
+        <section id="skills" class="py-16">
+            <h2 class="section-title text-3xl font-bold">Skills & Expertise</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Technical Skills -->
+                <div class="bg-white dark:bg-gray-700 p-6 rounded-xl shadow-lg dark:shadow-2xl hover:shadow-xl transition duration-300">
+                    <h3 class="text-2xl font-semibold mb-4 flex items-center text-blue-600 dark:text-amber-400 transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                        </svg>
+                        Technical Skills
+                    </h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="badge">Core Java</span>
+                        <span class="badge">SQL/MySQL</span>
+                        <span class="badge">RDBMS</span>
+                        <span class="badge">OOPs</span>
+                        <span class="badge">Data Structures</span>
+                        <span class="badge">XML & WSDL</span>
+                        <span class="badge">Operating System</span>
+                        <span class="badge">OIC</span>
+                        <span class="badge">PL/SQL</span>
+                        <span class="badge">SOA</span>
+                        <span class="badge">OSB</span>
+                        <span class="badge">Oracle Visual Builder</span>
+                        <span class="badge">Weblogic Admin Console & Enterprise Management Page</span>
+
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg dark:shadow-2xl hover:shadow-xl transition duration-300">
+                    <h3 class="text-2xl font-semibold mb-4 flex items-center text-blue-600 dark:text-amber-400 transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-3m-1.5-1.5V14M4 14v3h5M20 7H4a2 2 0 00-2 2v8a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z" />
+                        </svg>
+                        Soft Skills 
+                    </h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="badge">Collaboration</span>
+                        <span class="badge">Decision Making</span>
+                        <span class="badge">Polite & Empathetic</span>
+                        <span class="badge">Active Listening</span>
+                        <span class="badge">Stage Presence</span>
+                        <span class="badge">Presentation Skills</span>
+                        <span class="badge">Proven Leadership</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="border-b border-gray-200 dark:border-gray-700 my-8 transition-colors duration-300"></div>
+
+        <!-- 3. Experience Section -->
+        <section id="experience" class="py-16">
+            <h2 class="section-title text-3xl font-bold">Relevant Trainings & Experience</h2>
+
+            <div class="space-y-8">
+                <!-- Experience 1: ASE Trainee at Accenture -->
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-xl dark:shadow-2xl border-l-4 border-amber-400 dark:border-blue-600 transition-colors duration-300">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center">
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-gray-100 transition-colors duration-300">ASE Trainee in OIC</h3>
+                        <span class="text-sm font-medium text-gray-500 dark:text-gray-400 mt-1 sm:mt-0 transition-colors duration-300">Accenture | Trainee Program</span>
+                    </div>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 mb-4 italic transition-colors duration-300"></p>
+                    <ul class="list-disc pl-6 text-gray-700 dark:text-gray-200 space-y-2 transition-colors duration-300">
+                        <li>Gained foundational knowledge in enterprise software development and SAAS application Integration best practices.</li>
+                        <li>Participated in rigorous training modules covering SQL, PL/SQL, SOA Foundation & SOA Suite 12C, Jdeveloper, Weblogic Server OSB, Oracle Visual Builder and Oracle Cloud Integration</li>
+                        <li>Prepared for role responsibilities through hands-on simulations and assessment challenges along with multiple case studies and hands-on macro projects</li>
+                    </ul>
+                </div>
+
+                <!-- Experience 2: AICET Virtual Internship -->
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-xl dark:shadow-2xl border-l-4 border-amber-400 dark:border-blue-600 transition-colors duration-300">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center">
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-gray-100 transition-colors duration-300">AICET Cloud Virtual Internship</h3>
+                        <span class="text-sm font-medium text-gray-500 dark:text-gray-400 mt-1 sm:mt-0 transition-colors duration-300">AICET | Focused Training</span>
+                    </div>
+                    <p class="text-sm text-gray-600 dark:text-gray-400 mb-4 italic transition-colors duration-300"></p>
+                    <ul class="list-disc pl-6 text-gray-700 dark:text-gray-200 space-y-2 transition-colors duration-300">
+                        <li>Completed comprehensive online training covering modern cloud and software engineering principles.</li>
+                        <li>Applied theoretical knowledge to practical problem sets in a simulated corporate environment.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <div class="border-b border-gray-200 dark:border-gray-700 my-8 transition-colors duration-300"></div>
+
+        <!-- 4. Projects Section -->
+        <section id="projects" class="py-16">
+            <h2 class="section-title text-3xl font-bold">Featured Projects</h2>
+
+            <div class="space-y-12">
+                <!-- Project 1: CholestiX – A Non- Invasive Cholesterol prediction device -->
+                <div class="project-card bg-white dark:bg-gray-800 p-6 rounded-xl shadow-xl dark:shadow-2xl border-t-4 border-blue-600 dark:border-amber-400 transition-colors duration-300">
+                    <h3 class="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-2 transition-colors duration-300">CholestiX – Non-Invasive Cholesterol Prediction Device</h3>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-4 font-medium transition-colors duration-300">July 2024 – May 2025 | Tools: Python, Machine Learning, Java, Hardware Modules (IOT)</p>
+                    
+                    <p class="text-gray-700 dark:text-gray-200 mb-4 transition-colors duration-300">
+                        Developed a final year project device designed to calculate human cholesterol levels in a non-invasive manner, integrating **Machine Learning** for accurate prediction.
+                    </p>
+
+                    <h4 class="font-semibold text-gray-800 dark:text-gray-100 mb-2 transition-colors duration-300">Key Responsibilities & Contributions:</h4>
+                    <ul class="list-disc pl-6 text-gray-600 dark:text-gray-400 space-y-1 transition-colors duration-300">
+                        <li>Data Collection & Dataset Development: Collected and processed data of various components required to calculate the cholesterol from the blood components and developing a robust custom dataset.</li>
+                        <li>Algorithm Development: Contributed to the development of the predictive equation for calculating the most accurate cholesterol values from the readings.</li>
+                        <li>Publication: Responsible for designing the final thesis and serving as the first author for the published review & research paper, “CholestiX: An Innovative non – invasive cholesterol predicting system.”</li>
+                    </ul>
+                </div>
+
+                <!-- Project 2: Quote Box – one quote at a time -->
+                <div class="project-card bg-white dark:bg-gray-800 p-6 rounded-xl shadow-xl dark:shadow-2xl border-t-4 border-blue-600 dark:border-amber-400 transition-colors duration-300">
+                    <h3 class="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-2 transition-colors duration-300">Quote Box – Single Quote Display App</h3>
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-4 font-medium transition-colors duration-300">March 2024 – April 2024 | Tools: Javascript, HTML, CSS, API Integration</p>
+                    
+                    <p class="text-gray-700 dark:text-gray-200 mb-4 transition-colors duration-300">
+                        A dynamic web application allowing users to instantly access inspiring quotes with a single click and easily share them on Twitter.
+                    </p>
+
+                    <h4 class="font-semibold text-gray-800 dark:text-gray-100 mb-2 transition-colors duration-300">Key Responsibilities & Contributions:</h4>
+                    <ul class="list-disc pl-6 text-gray-600 dark:text-gray-400 space-y-1 transition-colors duration-300">
+                        <li>Front-End Development: Developed a fully responsive front-end using HTML & CSS, ensuring seamless functionality across various screen sizes.</li>
+                        <li>API Integration: Implemented real-time quote fetching by integrating an external API for fresh words of wisdom.</li>
+                        <li>Social Sharing: Added tweet functionality, allowing users to post their favorite quotes directly to Twitter.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="border-b border-gray-200 dark:border-gray-700 my-8 transition-colors duration-300"></div>
+
+        <!-- 5. Publications & Achievements Section -->
+        <section id="achievements" class="py-16">
+            <h2 class="section-title text-3xl font-bold">Publications & Achievements</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Publications -->
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg dark:shadow-2xl transition-colors duration-300">
+                    <h3 class="text-xl font-semibold mb-4 flex items-center text-blue-600 dark:text-amber-400 transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.468 9.57 5 8 5c-5.403 0-11 3-11 10 0 1.096.33 2.152.934 3 1.171-.97 3.393-2.343 4.29-2.5 1.766-.338 3.375-.71 5.385-1.077z" />
+                        </svg>
+                        Research Publications
+                    </h3>
+                    <ul class="space-y-4">
+                        <li>
+                            <p class="font-medium text-gray-900 dark:text-gray-100 transition-colors duration-300">“CholestiX: An Innovative non – invasive cholesterol predicting system”</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 transition-colors duration-300">Contributed as a first author for this review & research paper related to the final year project.</p>
+                        </li>
+                        <li>
+                            <p class="font-medium text-gray-900 dark:text-gray-100 transition-colors duration-300">“Secure Entry: Revolutionizing Access Control with OTP-Based Door Lock System”</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 transition-colors duration-300">Contributed as a first author for this research paper on access control security.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Achievements -->
+                <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg dark:shadow-2xl transition-colors duration-300">
+                    <h3 class="text-xl font-semibold mb-4 flex items-center text-blue-600 dark:text-amber-400 transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 20v-3m0 0l4-4m-4 4l-4-4m9.663-1H4.337A1.337 1.337 0 003 16.663V8.337A1.337 1.337 0 014.337 7h15.326c.741 0 1.337.596 1.337 1.337v8.326a1.337 1.337 0 01-1.337 1.337z" />
+                        </svg>
+                        Technical & Curriculum Activities
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-blue-600 dark:text-amber-400 mr-2">&bull;</span>
+                            <p class="text-gray-700 dark:text-gray-200 transition-colors duration-300">Achieved 3-star rank in Java on HackerRank, and have also attained star rankings in other skills, including SQL.</p>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-blue-600 dark:text-amber-400 mr-2">&bull;</span>
+                            <p class="text-gray-700 dark:text-gray-200 transition-colors duration-300">Demonstrated Leadership & Management expertise through Presidency of departmental forum.</p>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-blue-600 dark:text-amber-400 mr-2">&bull;</span>
+                            <p class="text-gray-700 dark:text-gray-200 transition-colors duration-300">Tested problem-solving skills in the "Nation Building" National Case Study Competition (2023 & 2024).</p>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="border-b border-gray-200 dark:border-gray-700 my-8 transition-colors duration-300"></div>
+
+        <!-- 6. Contact Section -->
+        <section id="contact" class="py-16 text-center">
+            <h2 class="section-title text-3xl font-bold mx-auto">Get In Touch</h2>
+            <p class="text-xl text-gray-700 dark:text-gray-500 mb-8 transition-colors duration-300">
+                I'm actively seeking opportunities and eager to connect on innovative projects.
+            </p>
+
+            <div class="flex flex-wrap justify-center items-center gap-6">
+                <!-- Email Link -->
+                <a href="mailto:hetaldevikar2@gmail.com" class="flex items-center space-x-2 p-4 bg-white dark:bg-gray-800 rounded-lg shadow-xl dark:shadow-2xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-600 dark:text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-2 4v7a2 2 0 01-2 2H5a2 2 0 01-2-2v-7" />
+                    </svg>
+                    <span class="font-medium text-gray-800 dark:text-gray-200">hetaldevikar2@gmail.com</span>
+                </a>
+                
+                <!-- Phone Link -->
+                <a href="tel:+919529900168" class="flex items-center space-x-2 p-4 bg-white dark:bg-gray-800 rounded-lg shadow-xl dark:shadow-2xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-600 dark:text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-3.28a1 1 0 01-.948-.684l-1.498-4.493a1 1 0 00-1.21-.502l-2.257 1.13a11.042 11.042 0 00-5.516-5.516l-1.13 2.257a1 1 0 00-.502 1.21L4.684 8.28A1 1 0 014 9.28V5z" />
+                    </svg>
+                    <span class="font-medium text-gray-800 dark:text-gray-200">(+91) 9529900168</span>
+                </a>
+
+                <!-- LinkedIn Link -->
+                <a href="https://www.linkedin.com/in/hetal-devikar/" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-2 p-4 bg-white dark:bg-gray-800 rounded-lg shadow-xl dark:shadow-2xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                    <svg viewBox="0 0 24 24" class="h-6 w-6 text-blue-600 dark:text-amber-400" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M22.23 0H1.77C.8 0 0 .77 0 1.73v20.54C0 23.23.8 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73c0-.96-.79-1.73-1.77-1.73zM7.05 20.48H3.59V9.05h3.46v11.43zM5.32 7.55c-1.15 0-1.89-.78-1.89-1.75 0-.98.74-1.73 1.91-1.73 1.16 0 1.88.75 1.89 1.73 0 .97-.73 1.75-1.91 1.75zM20.48 20.48h-3.47v-5.61c0-1.34-.48-2.26-1.68-2.26-1.37 0-2.18.94-2.18 2.22v5.65H9.69V9.05h3.29v1.43c.43-.66 1.25-1.6 2.97-1.6 2.16 0 3.86 1.42 3.86 4.47v7.13h.67z"/></svg>
+                    <span class="font-medium text-gray-800 dark:text-gray-200">LinkedIn Profile</span>
+                </a>
+
+                <!-- GitHub Link -->
+                <a href="https://github.com/Hetal-Devikar15" target="_blank" rel="noopener noreferrer" class="flex items-center space-x-2 p-4 bg-white dark:bg-gray-800 rounded-lg shadow-xl dark:shadow-2xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                    <svg viewBox="0 0 24 24" class="h-6 w-6 text-blue-600 dark:text-amber-400" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577 0-.285-.011-1.042-.017-2.049-3.337.726-4.032-1.62-4.032-1.62-.544-1.381-1.325-1.748-1.325-1.748-1.089-.745.083-.729.083-.729 1.205.084 1.838 1.22 1.838 1.22 1.063 1.82 2.792 1.298 3.475.997.108-.775.419-1.298.762-1.599-2.651-.304-5.438-1.327-5.438-5.923 0-1.31.468-2.383 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23a11.026 11.026 0 013-1.041 11.026 11.026 0 013 1.041c2.293-1.552 3.3-.437 3.3-.437.652 1.652.241 2.873.118 3.176.768.838 1.236 1.911 1.236 3.221 0 4.596-2.788 5.619-5.619-5.918.43.372.823 1.102.823 2.222 0 1.604-.015 2.898-.015 3.286 0 .315.192.694.799.576C20.564 21.798 24 17.294 24 12 24 5.373 18.627 0 12 0z"/></svg>
+                    <span class="font-medium text-gray-800 dark:text-gray-200">GitHub Profile</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white dark:bg-gray-900 py-6 mt-12 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2025 Hetal Devikar. All rights reserved.</p>
+            <p class="text-sm text-gray-400 mt-2">Built with simplicity and modern design.</p>
+        </div>
+    </footer>
+
+    <!-- Link to external JavaScript file, loaded as a module for Firebase imports -->
+    <script type="module" src="script.js"></script>
+</body>
+</html>
